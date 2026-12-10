@@ -39,13 +39,13 @@
   },
   "devDependencies": {
     "@types/markdown-it": "^14.2.0",
-    "@vue/test-utils": "^2.5.1",
+    "@vue/test-utils": "^2.6.0",
     "markdown-it": "^14.3.3",
-    "prettier": "^3.9.10",
-    "tsdown": "^0.23.5",
+    "prettier": "^3.10.2",
+    "tsdown": "^0.23.10",
     "vitepress": "^2.0.0-alpha.21",
     "vitepress-plugin-tabs": "workspace:*",
-    "vue": "^3.5.45"
+    "vue": "^3.5.47"
   },
   "peerDependencies": {
     "vitepress": "^1.0.0 || ^2.0.0-alpha.17",
