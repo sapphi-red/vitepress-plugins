@@ -40,12 +40,18 @@
   "devDependencies": {
     "@types/markdown-it": "^14.2.0",
     "@types/markdown-it-attrs": "^4.1.3",
-    "markdown-it": "^14.3.3",
+    "markdown-it": "^14.4.0",
     "markdown-it-attrs": "^4.5.0",
-    "tsdown": "^0.23.5"
+    "tsdown": "^0.23.12"
   },
   "peerDependencies": {
+    "@types/markdown-it": "^14.2.0",
     "vitepress": "^1.0.0 || ^2.0.0-alpha.17",
     "vitepress-plugin-tabs": "workspace:^0.9.0"
+  },
+  "peerDependenciesMeta": {
+    "@types/markdown-it": {
+      "optional": true
+    }
   }
 }
