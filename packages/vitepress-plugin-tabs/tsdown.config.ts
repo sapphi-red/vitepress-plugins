@@ -19,7 +19,7 @@ export default defineConfig([
         entry: ['src/client/index.ts'],
         platform: name === 'browser' ? 'browser' : 'node',
         format: 'esm',
-        dts: { vue: true },
+        dts: { tsc: { vue: true } },
         plugins: [vue({ isProduction: true, ssr: name === 'ssr' })],
         outDir: `dist/client/${name}`,
         fixedExtension: false,
